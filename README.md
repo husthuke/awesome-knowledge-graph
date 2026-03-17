@@ -390,6 +390,9 @@ OAG（Open Academic Graph包含来自MAG的166,192,182篇论文和来自AMiner�
 #### 简易电影领域知识图谱及KBQA系统
 - https://github.com/SimmerChan/KG-demo-for-movie
 
+#### 佛教知识图谱
+- [FoJin 佛津](https://github.com/xr843/fojin) - 开源佛教知识图谱与数字文本平台，9,600+ 实体（人物、寺院、经典、宗派）、3,800+ 关系，力导向图可视化探索，聚合 440+ 全球佛教数据源。
+
 
 ## 推广技术文章
 
