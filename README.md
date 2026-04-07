@@ -3,6 +3,7 @@
 
 ---
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for knowledge graph workflow orchestration, automated graph database pipeline management, and multi-agent coordination. MIT licensed.
 ## 目录
 - [理论及论文](#理论及论文)
 - [图谱及数据集](#图谱及数据集)
