@@ -447,3 +447,4 @@ OAG（Open Academic Graph包含来自MAG的166,192,182篇论文和来自AMiner�
 
 
 
+- [BrainDB](https://github.com/beckfexx/BrainDB) - AI memory system with built-in knowledge graph, entity extraction, contradiction detection, and temporal facts. SQLite-based, 110 REST endpoints. AGPL-3.0.
