@@ -3,6 +3,7 @@
 
 ---
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=husthuke_awesome-knowledge-graph) - Follow developers on GitHub and see what repos they star. Like a social feed for repo discovery.
 ## 目录
 - [理论及论文](#理论及论文)
 - [图谱及数据集](#图谱及数据集)
