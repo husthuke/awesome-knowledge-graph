@@ -251,6 +251,7 @@ OAG（Open Academic Graph包含来自MAG的166,192,182篇论文和来自AMiner�
 
 - [官网地址](http://deepdive.stanford.edu/)
 - [Github地址](https://github.com/HazyResearch/deepdive)
+- [Wikidata Entity Knowledge Graph MCP](https://www.mcpstamp.com/free-servers/wikidata-entity-knowledge-graph-mcp/) - Public MCP server for querying Wikidata entity summaries, structured claims, sitelinks, and company identifiers.
 
 
 ### 知识表示
