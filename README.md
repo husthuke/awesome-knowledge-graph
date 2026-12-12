@@ -335,6 +335,7 @@ OAG（Open Academic Graph包含来自MAG的166,192,182篇论文和来自AMiner�
 - [AICon 2019知识图谱专题](https://aicon.infoq.cn/2019/beijing/track/658)
 - [AICon 2018知识图谱深度培训](https://aicon2018.geekbang.org/training/1315)
 - [AICon 2017知识图谱技术实践](https://aicon2017.geekbang.org/training/1)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ### BDTC
 - [BDTC 2018 医疗知识图谱的构建和应用](./conference/医疗知识图谱的构建和应用.pdf)
